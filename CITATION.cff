@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite this guide. Prices and limits move fast — verify against the live docs before spending money."
+title: "grok bots: the ultimate guide to grok bots"
+authors:
+  - family-names: "Abernathy"
+    given-names: "Jereme"
+version: 0.1.0
+date-released: 2026-12-06
+type: software
+repository-code: "https://github.com/jeremedotxyz/grok-bots"
+keywords:
+  - grok
+  - xai
+  - bots
+  - api
+  - guide
