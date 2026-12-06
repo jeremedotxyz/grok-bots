@@ -82,3 +82,4 @@ The repository social preview is a 1280 × 640 card in the guide's voice: the of
 *built as a working draft. verify the numbers on the live docs before you spend money or ship anything. if something in here is wrong, it's wrong because grok changed it since december 6, 2026, not because anyone made it up.*
 
 license: mit. do what you want with it, keep the notice.
+
